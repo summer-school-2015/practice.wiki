@@ -67,10 +67,12 @@ CIRCLE 3.1415
 TRIANGLE 12.5
 </pre>
 
+Исходный код должен быть закомичен в каталог 3-sort
+
 **Для продвинутых**
 
 * Применить в программе [java.util.List](https://docs.oracle.com/javase/8/docs/api/java/util/List.html)
-
+* Исходный код должен быть закомичен в каталог 3-sortex
 
 
 

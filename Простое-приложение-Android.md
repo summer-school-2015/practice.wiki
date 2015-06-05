@@ -37,18 +37,18 @@ public class MyActivity extends Activity implements View.OnClickListener {
 
     public void onClick(View v) {
 
-            if( v instanceof Button) {
-                Button button = (Button)v;
+           if( v instanceof Button) {
+               Button button = (Button)v;
 
-                int clicks = Integer.parseInt(button.getText().toString());
-                clicks++;
+               int clicks = Integer.parseInt(button.getText().toString());
+               clicks++;
 
-                button.setText(String.valueOf(clicks));
+               button.setText(String.valueOf(clicks));
 
-                if(clicks%10 == 0)
-                    button.setBackgroundColor(Color.RED);
-                else
-                    button.setBackgroundColor(Color.GREEN);
+               if(clicks%10 == 0)
+                   button.setBackgroundColor(Color.RED);
+               else
+                   button.setBackgroundColor(Color.GREEN);
             }
         }
 }

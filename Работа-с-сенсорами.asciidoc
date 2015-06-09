@@ -39,3 +39,4 @@ public class apl2 extends Activity implements SensorEventListener
     public void onAccuracyChanged(Sensor sensor, int accuracy) {
     }
 }
+http://developer.android.com/guide/topics/sensors/sensors_overview.html

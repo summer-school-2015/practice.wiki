@@ -12,6 +12,7 @@
 * 05.06 [[Простое приложение Android]]
 * 08.06 [[Формулировка проектов]]
 * 09.06, 10.06, 11.06 [[Работа над проектами]]
+* [Форма обратной связи](https://docs.google.com/forms/d/1_ksKw5SUxtty8Lf_ETX3_Ke6RrBSteK1NBVvBoM3blI/viewform?usp=send_form)
 
 ## Возможности Android
 
